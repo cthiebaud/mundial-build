@@ -13,6 +13,7 @@
 | `extras/` | Supplementary data not consumed by the main map (`wc2026_gdp.json`, `wc2026_gdp_pc_ppp.json`, `wc2026_hdi.json`) |
 | `pages/` | Self-contained HTML pages hosted from this repo (`wc2026_correlation.html`) |
 | `infographics/` | Infographic HTML sources |
+| `docs/` | Standalone reference docs and cross-repo handoff prompts not part of the build sequence itself: per-file build-pipeline diagrams (`elo_rank.md`, `map_data.md`, `r32_teams.md`, `patch_kosovo.md`), the shipped player/coach data model (`player-data-model-prompt.md`), a code-metrics snapshot (`code_metrics_born-in-plays-for.md`), and not-yet-actioned prompts for a `mundial`-scoped session (`KDE-prompt.md`, `uk-nations-geojson-provenance-prompt.md`) |
 
 ### `data/` submodule — what belongs there
 

@@ -3,7 +3,7 @@
 kde_risk.py — "talent production" relative-risk surface: where WC2026
 players/coaches were born, per person actually living nearby, as a smooth
 2D map layer (mundial's own build step; consumed by a separate `mundial`
-frontend session — see KDE-prompt.md's Prompt 2 for that handoff).
+frontend session — see docs/KDE-prompt.md's Prompt 2 for that handoff).
 
 Two Gaussian KDE surfaces on the SAME 0.25°, world-extent grid and kernel
 bandwidth (so they're directly comparable cell-by-cell):
