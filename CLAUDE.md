@@ -17,7 +17,7 @@
 ### `data/` submodule — what belongs there
 
 Only files consumed directly by the `mundial` frontend belong in the submodule:
-`elo_rank.json`, `elo_history.json`, `uk-nations.geojson`, `fixtures.json`,
+`elo_rank.json`, `elo_history.json`, `fixtures.json`,
 `kde_risk.json`, `hotspots.json`, and the
 pid-keyed `v2/` files (`v2/map.json`, `v2/live.json`, `v2/status.json`,
 `v2/discipline.json`, `v2/birthplace.json`,

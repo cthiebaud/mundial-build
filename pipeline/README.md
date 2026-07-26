@@ -8,8 +8,8 @@ and `cd pipeline && python3 foo.py` are equivalent.
 Output that the `mundial` frontend actually fetches lives in the `data/`
 submodule (see `CLAUDE.md` for the commit workflow — data changes commit
 in the submodule first, then the pointer is bumped here). As of the July
-2026 frontend migration that's `data/elo_rank.json`,
-`data/uk-nations.geojson`, and the pid-keyed `data/v2/` files — **not**
+2026 frontend migration that's `data/elo_rank.json`
+and the pid-keyed `data/v2/` files — **not**
 `map_data.json`/`player_wiki.json`/`wiki_<lang>.json`/`r32_teams.json`, which
 now live in `pipeline/` as build-internal intermediates (see "Relational
 model" below). `r32_teams.json`'s frontend-facing role (api-football team id

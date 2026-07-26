@@ -5,7 +5,7 @@
 ```mermaid
 flowchart TD
     SRC["Manual source\n(GeoJSON for England, Scotland, Wales, Northern Ireland)"]
-    OUT["data/uk-nations.geojson"]
+    OUT["mundial/geo/uk-nations.geojson"]
 
     SRC -->|"committed once, never regenerated"| OUT
 ```
